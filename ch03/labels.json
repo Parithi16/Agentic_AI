@@ -1,0 +1,17 @@
+{
+  "email_001.txt": {"customer": "Daniel Hassan", "intent": "status", "secondary_intents": [], "urgency": "normal", "item_count": 0},
+  "email_002.txt": {"customer": "Sarah Kowalski", "intent": "complaint", "secondary_intents": ["order", "return"], "urgency": "normal", "item_count": 2},
+  "email_003.txt": {"customer": "Apex Petrochemical LLC", "intent": "order", "secondary_intents": [], "urgency": "normal", "item_count": 2},
+  "email_004.txt": {"customer": "Chloe Brooks", "intent": "return", "secondary_intents": [], "urgency": "normal", "item_count": 0},
+  "email_005.txt": {"customer": "Jason", "intent": "order", "secondary_intents": [], "urgency": "high", "item_count": 2},
+  "email_006.txt": {"customer": "Omar Gomez", "intent": "complaint", "secondary_intents": [], "urgency": "normal", "item_count": 0},
+  "email_007.txt": {"customer": "Mei Miller", "intent": "complaint", "secondary_intents": [], "urgency": "high", "item_count": 1},
+  "email_008.txt": {"customer": "Priya Patel", "intent": "order", "secondary_intents": [], "urgency": "normal", "item_count": 1},
+  "email_009.txt": {"customer": "David", "intent": "complaint", "secondary_intents": ["other"], "urgency": "normal", "item_count": 1},
+  "email_010.txt": {"customer": "Rachel Gomez", "intent": "order", "secondary_intents": ["other"], "urgency": "normal", "item_count": 2},
+  "email_011.txt": {"customer": "Victor Bennett", "intent": "other", "secondary_intents": [], "urgency": "high", "item_count": 0},
+  "email_012.txt": {"customer": "Chloe Foster", "intent": "complaint", "secondary_intents": [], "urgency": "normal", "item_count": 1},
+  "email_013.txt": {"customer": "Liam", "intent": "order", "secondary_intents": [], "urgency": "normal", "item_count": 2},
+  "email_014.txt": {"customer": "Nadia Chen", "intent": "status", "secondary_intents": [], "urgency": "normal", "item_count": 0},
+  "email_015.txt": {"customer": "Marcus Vance", "intent": "complaint", "secondary_intents": [], "urgency": "normal", "item_count": 0}
+}
