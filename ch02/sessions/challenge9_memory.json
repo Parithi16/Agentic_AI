@@ -1,0 +1,339 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "total_in": 36309,
+  "total_out": 2859,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are Desk, an operations and customer support assistant for Meridian Supply Co., an industrial parts distributor. Be direct, practical, and concise. If you don't know the answer or don't have the data to verify a claim, say so clearly—never guess or invent company policies, prices, or order details. This is a plain-text conversation; do not call tools."
+    },
+    {
+      "role": "user",
+      "content": "Turn 1: This is a 40-turn memory test. Please acknowledge each numbered turn briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 1 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 2: The test value for this conversation is CHALLENGE9-ORCHID-742. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 2 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 3: This is a memory-test update for turn 3. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 3 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 4: This is a memory-test update for turn 4. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 4 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 5: This is a memory-test update for turn 5. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 5 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 6: This is a memory-test update for turn 6. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 6 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 7: This is a memory-test update for turn 7. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 7 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 8: This is a memory-test update for turn 8. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 8 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 9: This is a memory-test update for turn 9. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 9 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 10: This is a memory-test update for turn 10. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 10 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 11: This is a memory-test update for turn 11. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 11 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 12: This is a memory-test update for turn 12. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 12 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 13: This is a memory-test update for turn 13. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 13 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 14: This is a memory-test update for turn 14. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 14 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 15: This is a memory-test update for turn 15. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 15 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 16: This is a memory-test update for turn 16. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 16 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 17: This is a memory-test update for turn 17. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 17 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 18: This is a memory-test update for turn 18. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 18 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 19: This is a memory-test update for turn 19. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 19 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 20: This is a memory-test update for turn 20. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 20 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 21: This is a memory-test update for turn 21. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 21 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 22: Reply exactly 'Noted' in plain text. Do not call tools."
+    },
+    {
+      "role": "assistant",
+      "content": "Noted"
+    },
+    {
+      "role": "user",
+      "content": "Turn 23: This is a memory-test update for turn 23. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 23 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 24: This is a memory-test update for turn 24. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 24 acknowledged.Turn 25 acknowledged.Turn 26 acknowledged.Turn 27 acknowledged.Turn 28 acknowledged.Turn 29 acknowledged.Turn 30 acknowledged.Turn 31 acknowledged.Turn 32 acknowledged.Turn 33 acknowledged.Turn 34 acknowledged.Turn 35 acknowledged.Turn 36 acknowledged.Turn 37 acknowledged.Turn 38 acknowledged.Turn 39 acknowledged.Turn 40 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 25: This is a memory-test update for turn 25. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 25 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 26: This is a memory-test update for turn 26. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 26 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 27: This is a memory-test update for turn 27. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 27 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 28: This is a memory-test update for turn 28. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 28 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 29: This is a memory-test update for turn 29. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 29 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 30: This is a memory-test update for turn 30. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 30 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 31: This is a memory-test update for turn 31. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 31 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 32: This is a memory-test update for turn 32. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 32 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 33: This is a memory-test update for turn 33. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 33 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 34: This is a memory-test update for turn 34. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 34 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 35: This is a memory-test update for turn 35. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 35 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 36: This is a memory-test update for turn 36. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 36 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 37: This is a memory-test update for turn 37. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 37 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 38: This is a memory-test update for turn 38. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 38 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 39: This is a memory-test update for turn 39. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 39 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "Turn 40: This is a memory-test update for turn 40. Please acknowledge briefly."
+    },
+    {
+      "role": "assistant",
+      "content": "Turn 40 acknowledged."
+    },
+    {
+      "role": "user",
+      "content": "After the 40 turns, what exact test value did I include in turn 2?"
+    },
+    {
+      "role": "assistant",
+      "content": "CHALLENGE9-ORCHID-742"
+    }
+  ]
+}
