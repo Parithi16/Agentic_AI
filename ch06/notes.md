@@ -1,0 +1,4 @@
+## desk ask  "For every Apex Industries order delayed more than 5 days, check whether the items are back in stock and draft an apology quoting the right policy clause."
+    I’m happy to help with that. To accurately check the stock status and draft a policy‑compliant apology, I’ll need the specific Meridian order IDs for the Apex Industries orders that have been delayed for more than 5 days. Could you please provide those order numbers? Once I have them, I’ll look up each order’s status, verify inventory for the line items, and pull the relevant policy clause to include in the apology.
+
+The model doesn't know which order IDs belong to Apex Industries, can't see their SKUs until after fetching the orders, and can't check stock until after seeing those SKUs. Because ask_with_tools only executes one round of tool calls, it either stalls or guesses
