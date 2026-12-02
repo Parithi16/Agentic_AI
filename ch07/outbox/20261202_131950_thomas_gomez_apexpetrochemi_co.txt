@@ -1,0 +1,30 @@
+To: thomas.gomez@apexpetrochemi.com
+Subject: Apology for Delay - Order MS-10217 (Items Now In Stock)
+
+Dear Thomas Gomez,
+
+I am writing to sincerely apologize for the significant delay in fulfilling your order MS-10217, placed on May 11, 2026. This order has been pending for 205 days, which far exceeds our standard lead time commitments.
+
+**Order Details:**
+- Order ID: MS-10217
+- Order Date: May 11, 2026
+- Items:
+  1. 6 in 316SS/Graphite Spiral Wound Gasket (SKU: MS-SEL-0101) × 4
+  2. 24V DC 1/16 DIN PID Temperature Controller (High-Temp) (SKU: MS-ACT-0112) × 6
+  3. 0.5 HP Polypropylene Diaphragm Pump (SKU: MS-PMP-0101) × 9
+  4. 0-500 PSI PT100 316SS Probe RTD Temperature Sensor (Heavy-Duty) (SKU: MS-SNS-0118) × 2
+
+**Good News:** I have verified that **all items are now back in stock** and ready for immediate shipment:
+- MS-SEL-0101: 97 units available
+- MS-ACT-0112: 80 units available
+- MS-PMP-0101: 232 units available
+- MS-SNS-0118: 173 units available
+
+**Policy Reference:** Per our Backorder and Lead Time Policy (POL-BCK-009, effective April 1, 2025), standard lead time for out-of-stock catalog items is 7–14 business days, and customers should be notified within 4 business hours with an estimated restock date [09_backorder_and_lead_times.md#2]. We fell short of this commitment, and I apologize for the lack of timely communication.
+
+We are expediting your order for immediate shipment. You will receive tracking information within 24 hours. As a gesture of goodwill for the extended wait, we are waiving all freight charges on this shipment.
+
+Please let me know if you have any questions or would prefer an alternative resolution.
+
+Sincerely,
+Meridian Supply Co. Operations Team
