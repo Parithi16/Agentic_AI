@@ -1,0 +1,162 @@
+[
+  {
+    "question": "What is the current return window for unopened items?",
+    "expected_sources": ["02_returns_policy_2026.md"]
+  },
+  {
+    "question": "What restocking fee applies to returned industrial valves?",
+    "expected_sources": ["02_returns_policy_2026.md"]
+  },
+  {
+    "question": "Are opened or installed parts eligible for return?",
+    "expected_sources": ["02_returns_policy_2026.md"]
+  },
+  {
+    "question": "How do customers request an RMA number for a return?",
+    "expected_sources": ["02_returns_policy_2026.md"]
+  },
+  {
+    "question": "Who pays return shipping for non-defective returns?",
+    "expected_sources": ["02_returns_policy_2026.md"]
+  },
+  {
+    "question": "How long is the standard warranty on pumps and valves?",
+    "expected_sources": ["03_warranty_policy.md"]
+  },
+  {
+    "question": "What conditions void the Meridian product warranty?",
+    "expected_sources": ["03_warranty_policy.md"]
+  },
+  {
+    "question": "How are warranty replacement claims submitted and processed?",
+    "expected_sources": ["03_warranty_policy.md"]
+  },
+  {
+    "question": "Are wear parts like O-rings and seals covered under warranty?",
+    "expected_sources": ["03_warranty_policy.md"]
+  },
+  {
+    "question": "What is the cutoff time for same-day shipping?",
+    "expected_sources": ["04_shipping_and_freight.md"]
+  },
+  {
+    "question": "What are the transit times for standard ground versus expedited freight?",
+    "expected_sources": ["04_shipping_and_freight.md"]
+  },
+  {
+    "question": "Does Meridian offer free freight shipping above an order threshold?",
+    "expected_sources": ["04_shipping_and_freight.md"]
+  },
+  {
+    "question": "What is the policy for liftgate delivery and freight surcharges?",
+    "expected_sources": ["04_shipping_and_freight.md"]
+  },
+  {
+    "question": "What packaging and labeling rules apply to hazardous goods?",
+    "expected_sources": ["05_hazardous_goods_handling.md"]
+  },
+  {
+    "question": "Where can customers obtain Safety Data Sheets (SDS) for chemical-handling items?",
+    "expected_sources": ["05_hazardous_goods_handling.md"]
+  },
+  {
+    "question": "Are hazardous materials eligible for air freight or expedited shipping?",
+    "expected_sources": ["05_hazardous_goods_handling.md"]
+  },
+  {
+    "question": "What are the bulk discount tiers for high-volume orders?",
+    "expected_sources": ["06_bulk_pricing_and_discounts.md"]
+  },
+  {
+    "question": "What discount percentage applies to an order over $15,000?",
+    "expected_sources": ["06_bulk_pricing_and_discounts.md"]
+  },
+  {
+    "question": "Are bulk volume discounts stackable with contract pricing?",
+    "expected_sources": ["06_bulk_pricing_and_discounts.md"]
+  },
+  {
+    "question": "How long are formal bulk price quotes valid?",
+    "expected_sources": ["06_bulk_pricing_and_discounts.md"]
+  },
+  {
+    "question": "What are the default payment terms for new business accounts?",
+    "expected_sources": ["07_credit_terms_and_invoicing.md"]
+  },
+  {
+    "question": "How does a customer qualify for Net-30 or Net-60 credit terms?",
+    "expected_sources": ["07_credit_terms_and_invoicing.md"]
+  },
+  {
+    "question": "What late fee applies to overdue invoices?",
+    "expected_sources": ["07_credit_terms_and_invoicing.md"]
+  },
+  {
+    "question": "How are invoices issued and which payment methods are accepted?",
+    "expected_sources": ["07_credit_terms_and_invoicing.md"]
+  },
+  {
+    "question": "Can a standard order be canceled after it has already been packed or shipped?",
+    "expected_sources": ["08_order_cancellation_policy.md"]
+  },
+  {
+    "question": "Is there a cancellation fee if an order is canceled before dispatch?",
+    "expected_sources": ["08_order_cancellation_policy.md"]
+  },
+  {
+    "question": "How do customers submit an order cancellation request?",
+    "expected_sources": ["08_order_cancellation_policy.md"]
+  },
+  {
+    "question": "What is the standard lead time for backordered items?",
+    "expected_sources": ["09_backorder_and_lead_times.md"]
+  },
+  {
+    "question": "Does Meridian ship partial orders when one line item is backordered?",
+    "expected_sources": ["09_backorder_and_lead_times.md"]
+  },
+  {
+    "question": "How are customers notified when a backordered item is delayed?",
+    "expected_sources": ["09_backorder_and_lead_times.md"]
+  },
+  {
+    "question": "What is the minimum order quantity for custom fabrication?",
+    "expected_sources": ["10_custom_fabrication_policy.md"]
+  },
+  {
+    "question": "Can a custom-fabricated order be canceled or returned after production starts?",
+    "expected_sources": ["10_custom_fabrication_policy.md"]
+  },
+  {
+    "question": "How should damaged-in-transit freight deliveries be reported upon arrival?",
+    "expected_sources": ["11_damaged_in_transit_claims.md"]
+  },
+  {
+    "question": "What documentation or photos are required to file a transit damage claim?",
+    "expected_sources": ["11_damaged_in_transit_claims.md"]
+  },
+  {
+    "question": "What export compliance documentation is required for international shipments?",
+    "expected_sources": ["12_international_export_compliance.md"]
+  },
+  {
+    "question": "Are there restricted countries or dual-use export controls on Meridian parts?",
+    "expected_sources": ["12_international_export_compliance.md"]
+  },
+  {
+    "question": "What are the specifications and price for SKU MS-VLV-0200?",
+    "expected_sources": ["catalog.csv"]
+  },
+  {
+    "question": "Look up SKU MS-SNS-0102 in the product catalog.",
+    "expected_sources": ["catalog.csv"]
+  },
+  {
+    "question": "MS-VLV-0200",
+    "expected_sources": ["catalog.csv"]
+  },
+  {
+    "question": "Which catalog item is a 2-inch 316 stainless ball valve?",
+    "expected_sources": ["catalog.csv"]
+  }
+]
