@@ -1,0 +1,29 @@
+{
+  "servers": [
+    {
+      "name": "meridian-ops",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/meridian_mcp_server.py", "--transport", "stdio"],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "HF_HUB_DISABLE_PROGRESS_BARS": "1",
+        "TOKENIZERS_PARALLELISM": "false"
+      }
+    },
+    {
+      "name": "filesystem",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": [
+        "D:/ai_task/Agentic_AI/ch08/filesystem_mcp_server.py",
+        "--allowed-dirs",
+        "D:/ai_task/Agentic_AI/ch08/workspace",
+        "D:/policies"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  ]
+}

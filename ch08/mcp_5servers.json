@@ -1,0 +1,39 @@
+{
+  "servers": [
+    {
+      "name": "meridian-ops",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/meridian_mcp_server.py", "--transport", "stdio"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    },
+    {
+      "name": "filesystem",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/filesystem_mcp_server.py", "--allowed-dirs", "D:/ai_task/Agentic_AI/ch08/workspace"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    },
+    {
+      "name": "ops-extra-1",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/extra_tools_mcp_server.py", "--name", "ops-extra-1", "--prefix", "ext1", "--count", "15"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    },
+    {
+      "name": "ops-extra-2",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/extra_tools_mcp_server.py", "--name", "ops-extra-2", "--prefix", "ext2", "--count", "15"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    },
+    {
+      "name": "ops-extra-3",
+      "transport": "stdio",
+      "command": "D:/ai_task/Agentic_AI/.venv/Scripts/python.exe",
+      "args": ["D:/ai_task/Agentic_AI/ch08/extra_tools_mcp_server.py", "--name", "ops-extra-3", "--prefix", "ext3", "--count", "15"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+To: ops@example.com
+Subject: Status Update: Apex Industries Open Orders & MS-VLV-0200 Stock
+
+Hi Ops Team,
+
+Here's a brief status update:
+
+**Open Orders — Apex Petrochemical LLC (5 orders)**
+- MS-10172: Pending, 98 days old, $4,366.35
+- MS-10265: Processing, 119 days old, $29,634.25
+- MS-10460: Processing, 176 days old, $3,281.21
+- MS-10039: Processing, 182 days old, $922.32
+- MS-10217: Pending, 205 days old, $19,996.44
+
+**Stock — SKU MS-VLV-0200 (2 in 316 Stainless Steel Ball Valve)**
+- 142 units in stock (available)
+
+Let me know if you need any further details.
+
+Best,
+Desk
